@@ -2,6 +2,22 @@
 
 Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.
 
+<!-- downstream-landing-20261201 -->
+
+## About this checkout
+
+**Plugin catalog and integration guide**
+
+This checkout is a downstream fork of the official Cursor plugin specification and catalog. The manifests at the selected revision, not a marketplace table or a fork name, determine the packaged content.
+
+[Catalog](#plugins) · [Marketplace manifest](.cursor-plugin/marketplace.json) · [Repository structure](#repository-structure) · [License](#license) · [Checkout and qualification guide](docs/downstream-checkout.md)
+
+Review a plugin's manifest, individual README, permissions, skills/rules, MCP configuration and licensing before use. A manifest or listing is not evidence of installation, compatibility, authorization or a live connector. Use the original upstream project for current marketplace documentation.
+
+The original upstream attribution and reference material are preserved below.
+
+<!-- /downstream-landing-20261201 -->
+
 ## Plugins
 
 | `name` | Plugin | Author | Category | `description` (from marketplace) |
